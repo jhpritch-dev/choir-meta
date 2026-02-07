@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+
+# ============================================
+# COPYRIGHTED SOURCE DATA - DO NOT COMMIT
+# ============================================
+data/sources/
+data/imports/
+*.docx
+*.xlsx
+*.xls
+data/**/*.pdf
+# ============================================
+
+# Redis
+dump.rdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+temp/
+uploads/
